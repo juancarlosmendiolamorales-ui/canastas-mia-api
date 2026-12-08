@@ -8,7 +8,7 @@ import { db } from "./db.js";
 
 // HOJA_ID vacío apaga la sincronización (lo usan las pruebas).
 const HOJA_ID = process.env.HOJA_ID ?? "1oHg_XLiX2UTA43lFUwkWnn8r77grOSZfo_Cucsfe5UI";
-const URL_HOJA = `https://docs.google.com/spreadsheets/d/${HOJA_ID}/gviz/tq?tqx=out:csv`;
+const URL_HOJA = `https://docs.google.com/spreadsheets/d/${HOJA_ID}/gviz/tq?tqx=out:csv&headers=1`;
 
 // Lee un CSV respetando las comillas: "1 Panetón, 1 Leche" es UN solo campo.
 export function leerCSV(texto) {
