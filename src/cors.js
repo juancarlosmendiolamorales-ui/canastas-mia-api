@@ -3,7 +3,7 @@
 // otra dirección, salvo que el servidor diga "esa página sí está permitida".
 // Las direcciones permitidas van en CORS_ORIGENES, separadas por comas.
 const POR_DEFECTO = process.env.NODE_ENV === "production"
-  ? "https://canastas-mia.onrender.com" // el catálogo publicado
+  ? "https://canastasjyn.com,https://canastas-mia.onrender.com" // el catálogo publicado (dominio propio y dirección vieja)
   : "http://localhost:8080";
 const permitidos = new Set(
   (process.env.CORS_ORIGENES || POR_DEFECTO)

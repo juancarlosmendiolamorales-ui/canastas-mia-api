@@ -14,4 +14,4 @@ services:
       - key: DATABASE_URL
         sync: false # se pega a mano en Render: es secreta
       - key: CORS_ORIGENES
-        value: https://canastas-mia.onrender.com # el catálogo
+        value: https://canastasjyn.com,https://canastas-mia.onrender.com # el catálogo (dominio propio y dirección vieja)
